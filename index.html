@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Adventure Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <div id="game-container">
+    <h1 class="text-3xl font-bold mb-4">Pokémon Adventure Game</h1>
+    <div id="start-screen">
+      <h2 class="text-xl mb-2">Escolha a região do seu Pokémon inicial:</h2>
+      <select id="region-select" class="mb-4">
+        <option value="Kanto">Kanto</option>
+        <option value="Johto">Johto</option>
+        <option value="Hoenn">Hoenn</option>
+        <option value="Sinnoh">Sinnoh</option>
+        <option value="Unova">Unova</option>
+        <option value="Kalos">Kalos</option>
+        <option value="Alola">Alola</option>
+        <option value="Galar">Galar</option>
+        <option value="Paldea">Paldea</option>
+      </select>
+      <div id="starter-options" class="mb-4"></div>
+      <button id="confirm-starter" class="hidden">Confirmar Pokémon</button>
+    </div>
+    <div id="game-screen" class="hidden">
+      <h2 id="stage-display" class="text-xl mb-2">Estágio 1</h2>
+      <canvas id="game-canvas" width="400" height="250"></canvas>
+      <div id="wild-pokemon" class="mb-4"></div>
+      <div id="team-list" class="mb-4"></div>
+      <select id="active-pokemon" class="mb-4"></select>
+      <div id="action-buttons" class="mb-4">
+        <button id="battle-btn">Batalhar</button>
+        <button id="capture-btn">Tentar Capturar</button>
+        <button id="run-btn">Correr</button>
+      </div>
+      <div id="capture-prompt" class="hidden mb-4">
+        <p>Deseja adicionar ao time?</p>
+        <button id="add-to-team-yes">Sim</button>
+        <button id="add-to-team-no">Não</button>
+      </div>
+      <div id="replacement-prompt" class="hidden mb-4">
+        <p>Seu time está cheio! Escolha um Pokémon para substituir ou descarte o novo:</p>
+        <select id="replace-pokemon"></select>
+        <button id="replace-yes">Substituir</button>
+        <button id="replace-no">Descartar</button>
+      </div>
+      <div id="game-log" class="mt-4"></div>
+    </div>
+    <div id="end-screen" class="hidden">
+      <h2 id="end-message" class="text-xl mb-4"></h2>
+      <button id="restart-btn">Jogar Novamente</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

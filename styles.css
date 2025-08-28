@@ -1,0 +1,52 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-image: linear-gradient(to bottom, #ff4444, #ffffff);
+}
+#game-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+}
+#game-log {
+  height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #f9f9f9;
+  text-align: left;
+  font-size: 14px;
+}
+#game-canvas {
+  border: 2px solid #333;
+  background: #e0e0e0;
+  margin: 20px auto;
+  min-height: 250px; /* Increased to fit larger sprites */
+}
+button, select {
+  background: #ff4444;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+button:hover, select:hover {
+  background: #cc0000;
+}
+#team-list p {
+  margin: 5px 0;
+}
+#starter-options button {
+  margin: 10px; /* Increased margin for starter Pokémon buttons */
+}
